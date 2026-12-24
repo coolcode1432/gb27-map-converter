@@ -38,11 +38,11 @@ The original map is never changed, and existing projects are never overwritten. 
 |---|---|
 | Cubes | Normal, editable editor shapes |
 | Other geometry | Models you can move, scale and re-material. Models with several materials are split into parts |
-| Materials, textures, sky | |
-| Point and spot lights | |
-| Built-in props, mirrors, water, sounds, team spawns | |
+| Materials, textures, sky | Colors, bump maps, glow and transparency are kept. If the sky can't be read, the editor's default sky is used |
+| Point and spot lights | Keep their position, color, brightness, range and spot angle |
+| Built-in props, mirrors, water, sounds, team spawns | Placed where they were in the map. Sounds keep their volume, range and loop settings, and spawns keep their team |
 
-| Not converted | |
+| Not fully converted | What happens |
 |---|---|
 | Terrain | Comes in as solid models, so it can't be sculpted |
 | Teleporters, sensors, TVs and similar | Placed with default settings |
