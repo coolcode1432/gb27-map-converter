@@ -19,7 +19,7 @@ Windows only. `numpy` is required. `pillow` is optional; without it some bump te
 
 ## Convert a map
 
-1. Double-click **GBMap Converter.bat**. Your installed maps are listed automatically.
+1. Double-click **GBMap Converter.bat**. Your installed maps are listed automatically. (everyone is welcome to look all through the code if you're worried about anything malicious)
 2. Click a map, or hold Ctrl to pick several.
 3. Click **Convert** and wait for "Done".
 4. In GoreBox 27, open the Map Editor and open the project with the map's name.
